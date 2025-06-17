@@ -496,10 +496,10 @@ font-size: 10em;
             transform: scale(1.5);
         }
         .piercing-section .bg {
-            background-image: url('./action/piercing.jpg');
+            background-image: url('/public/action/piercing.jpg');
         }
         .tatto-section .bg {
-            background-image: url('./action/tattoo.jpg');
+            background-image: url('/public/tattoo.jpg');
         }
         .content {
              display: flex
