@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evoke</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <style>
+        @font-face {
+        font-family: 'Monument Extended';
+        src: url('./fonts/MonumentExtended-Regular.otf') format('opentype');
+        font-weight: normal;
+        }
+
+        @font-face {
+        font-family: 'Monument Extended';
+        src: url('./fonts/MonumentExtended-Ultrabold.otf') format('opentype');
+        font-weight: 900;
+        }
+    </style>
+</head>
+<body>
+     <canvas class="cursor-canvas"></canvas>
+
+    <div class="hero-section">
+        <nav>
+            <div><img src="/navbar/evoke-logo.png" alt="" class="evoke-logo"></div>
+            <div class="side-menu">
+                <ul>
+                    <li>Home</li>
+                    <li>About us</li>
+                    <li>Portfolio</li>
+                    <li>Contact us</li>
+                </ul>
+            </div>
+            <div class="menu-toggle">
+                <p id="menu-open">Menu</p>
+                <p id="menu-close">Close</p>
+            </div>
+        </nav>
+        <div class="menu-overlay black-bg">
+            <div class="menu-content">
+                <div class="menu-items">
+                    <div class="col-lg">
+                        <div class="menu-preview-img"><img src="./menu/img5.jpeg" alt="" /></div>
+                    </div>
+                    <div class="col-sm">
+                        <div class="menu-links">
+                            <div class="link">
+                                <a href="#" data-img="./menu/img1.jpeg">Visions</a>
+                            </div>
+                            <div class="link">
+                                <a href="#" data-img="./menu/img2.jpeg">Core</a>
+                            </div>
+                            <div class="link">
+                                <a href="#" data-img="./menu/img3.jpeg">Signals</a>
+                            </div>
+                            <div class="link">
+                                <a href="#" data-img="./menu/img4.jpeg">Connects</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        
+        <div class="">
+        <div class="trail-container">
+
+        </div>
+        <div class="hero-text">
+            <p>Infusing Art, <br> Igniting Stories!</p>
+            <h1><span>E</span> <span>V</span> <span>O</span> <span>K</span> <span>E</span></h1>
+        </div>
+    </div>
+    </div>
+    
+
+    <div class="about-us-section black-bg">
+        <h1>About the team</h1>
+        <div class="team-container">
+            <div class="team-box team-left">
+            <img src="team/team-img-sagar.png" alt="">
+            <div class="team-crendential">
+                <h2>Sagar Chaudhary</h2>
+            <p>Senior Tattoo Artist & Realism Tattoo Specialist </p>
+            </div>
+        </div>
+        <div class="team-box team-right">
+            <img src="team/team-img-imran.png" alt="">
+            <div class="team-crendential">
+            <h2>Imran Bhagat</h2>
+            <p>Senior Tattoo Artist & Specialist in Minimalist Tattoos</p>
+            </div>
+        </div>
+        <div class="team-box team-bottom">
+            <img src="team/team-img-chetan.png" alt="">
+            <div class="team-crendential">
+            <h2>Chetan Chaudhary</h2>
+            <p>Senior Tattoo Artist & Specialist in Color Tattoo Art  </p>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <div class="action-section">
+        <div class="piercing-section">
+            <div class="section-bg">
+                <div class="bg"></div>
+            </div>
+            <div class="section-content">
+               
+                <div class="content">
+                    <h1>Professional Piercing</h1>
+                    <p>Safe, stylish, and precise piercings by professionals you can trust.</p>
+                </div>
+            </div>
+        </div>
+        <div class="tatto-section">
+            
+            <div class="section-content">
+                 <div class="content">
+                    <h1>Custom Tattoo</h1>
+                    <p>Safe, stylish, and precise piercings by professionals you can trust.</p>
+                </div>
+            </div>
+            <div class="section-bg">
+                <div class="bg"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="image-showcase">
+        <section class="work">
+            <div class="row">
+                <div class="col">
+                    <div class="img" data-origin="right">
+                        <img src="./asset/img1.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col"></div>
+                <div class="col">
+                    <div class="img" data-origin="left">
+                        <img src="./asset/img2.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col"></div>
+            </div>
+            <div class="row">
+                <div class="col"></div>
+                <div class="col">
+                    <div class="img" data-origin="left">
+                        <img src="./asset/img3.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col">
+                   <div class="img" data-origin="right">
+                        <img src="./asset/img4.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col"></div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <div class="img" data-origin="right">
+                        <img src="./asset/img4.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col"></div>
+                <div class="col"></div>
+                <div class="col">
+                    <div class="img" data-origin="left">
+                        <img src="./asset/img5.jpeg" alt="" />
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col"></div>
+                <div class="col">
+                    <div class="img" data-origin="left">
+                        <img src="./asset/img6.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="img" data-origin="right">
+                        <img src="./asset/img7.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col"></div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <div class="img" data-origin="right">
+                        <img src="./asset/img8.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col"></div>
+                <div class="col"></div>
+                <div class="col">
+                    <div class="img" data-origin="left">
+                        <img src="./asset/img9.jpeg" alt="" />
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="row">
+                <div class="col">
+                  <div class="img" data-origin="right">
+                        <img src="./asset/img9.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col">
+                  <div class="img" data-origin="left">
+                        <img src="./asset/img10.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="img" data-origin="left">
+                        <img src="./asset/img11.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col"></div>
+            </div>
+            <div class="row">
+                <div class="col"></div>
+                <div class="col">
+                    <div class="img" data-origin="left">
+                        <img src="./asset/img11.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col"></div>
+                <div class="col">
+                    <div class="img" data-origin="left">
+                        <img src="./asset/img12.jpeg" alt="" />
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <div class="img" data-origin="right">
+                        <img src="./asset/img13.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col"></div>
+                <div class="col">
+                    <div class="img" data-origin="left">
+                        <img src="./asset/img14.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col"></div>
+            </div>
+            <div class="row">
+                <div class="col"></div>
+                <div class="col">
+                    <div class="img" data-origin="left">
+                        <img src="./asset/img15.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col"></div>
+                <div class="col">
+                  <div class="img" data-origin="right">
+                        <img src="./asset/img5.jpeg" alt="" />
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <div class="img" data-origin="right">
+                        <img src="./asset/img16.jpeg" alt="" />
+                    </div>
+                </div>
+                <div class="col"></div>
+                <div class="col"></div>
+                <div class="col">
+                    <div class="img" data-origin="left">
+                        <img src="./asset/img17.jpeg" alt="" />
+                    </div>
+                </div>
+            </div> -->
+        </section>
+    </div>
+
+    <div class="marquee-container">
+        <div class="section">
+            <div class="text-container" id="top-text">Evoke studio Reviews</div>
+        </div>
+        <div class="skew-container">
+            <div class="skew-box">
+                <div class="section">
+                    <div class="image-row" id="row1">
+                       
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section">
+                    <div class="image-row" id="row2">
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                        <div class="google-reviews">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Reviewer" />
+                                    <div class="reviewer-name">Kunal Chaudhari</div>
+                                </div>
+                                    <div class="review-rating">★★★★★</div>
+                                    <p class="review-text">Incredible team, clean studio, and professional service. Highly recommend!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="section">
+                    <div class="image-row" id="row3">
+                        <img src="https://via.placeholder.com/200" alt="Image 1">
+                        <img src="https://via.placeholder.com/200" alt="Image 2">
+                        <img src="https://via.placeholder.com/200" alt="Image 3">
+                        <img src="https://via.placeholder.com/200" alt="Image 4">
+                        <img src="https://via.placeholder.com/200" alt="Image 5">
+                        <img src="https://via.placeholder.com/200" alt="Image 6">
+                        <img src="https://via.placeholder.com/200" alt="Image 7">
+                        <img src="https://via.placeholder.com/200" alt="Image 8">
+                        <img src="https://via.placeholder.com/200" alt="Image 9">
+                        <img src="https://via.placeholder.com/200" alt="Image 10">
+                    </div>
+                </div>
+                <div class="section">
+                    <div class="image-row" id="row4">
+                        <img src="https://via.placeholder.com/200" alt="Image 1">
+                        <img src="https://via.placeholder.com/200" alt="Image 2">
+                        <img src="https://via.placeholder.com/200" alt="Image 3">
+                        <img src="https://via.placeholder.com/200" alt="Image 4">
+                        <img src="https://via.placeholder.com/200" alt="Image 5">
+                        <img src="https://via.placeholder.com/200" alt="Image 6">
+                        <img src="https://via.placeholder.com/200" alt="Image 7">
+                        <img src="https://via.placeholder.com/200" alt="Image 8">
+                        <img src="https://via.placeholder.com/200" alt="Image 9">
+                        <img src="https://via.placeholder.com/200" alt="Image 10">
+                    </div>
+                </div>
+                <div class="section">
+                    <div class="image-row" id="row5">
+                        <img src="https://via.placeholder.com/200" alt="Image 1">
+                        <img src="https://via.placeholder.com/200" alt="Image 2">
+                        <img src="https://via.placeholder.com/200" alt="Image 3">
+                        <img src="https://via.placeholder.com/200" alt="Image 4">
+                        <img src="https://via.placeholder.com/200" alt="Image 5">
+                        <img src="https://via.placeholder.com/200" alt="Image 6">
+                        <img src="https://via.placeholder.com/200" alt="Image 7">
+                        <img src="https://via.placeholder.com/200" alt="Image 8">
+                        <img src="https://via.placeholder.com/200" alt="Image 9">
+                        <img src="https://via.placeholder.com/200" alt="Image 10">
+                    </div>
+                </div>
+                <div class="section">
+                    <div class="image-row" id="row6">
+                        <img src="https://via.placeholder.com/200" alt="Image 1">
+                        <img src="https://via.placeholder.com/200" alt="Image 2">
+                        <img src="https://via.placeholder.com/200" alt="Image 3">
+                        <img src="https://via.placeholder.com/200" alt="Image 4">
+                        <img src="https://via.placeholder.com/200" alt="Image 5">
+                        <img src="https://via.placeholder.com/200" alt="Image 6">
+                        <img src="https://via.placeholder.com/200" alt="Image 7">
+                        <img src="https://via.placeholder.com/200" alt="Image 8">
+                        <img src="https://via.placeholder.com/200" alt="Image 9">
+                        <img src="https://via.placeholder.com/200" alt="Image 10">
+                    </div>
+                </div> -->
+            </div>
+        </div>
+        <div class="section">
+            <div class="text-container" id="bottom-text">What our customer has to say</div>
+        </div>
+    </div>
+
+<!-- artist slider -->
+
+    <div class="container-artist">
+    <div class="left-column">
+      <div class="artwork-slider" id="artworkSlider">
+        <!-- Artwork slides will be dynamically added -->
+      </div>
+      <div class="dot-nav" id="dotNav"></div>
+    </div>
+    <div class="right-column">
+      <h1 class="artist-name" id="artistName">Daro N'Vell</h1>
+      <div class="artist-slider">
+  <div class="artist-slides-container">
+    <div class="artist-slides" id="artistSlides">
+      <!-- Slides will be dynamically added -->
+    </div>
+  </div>
+</div>
+      <div class="artist-nav">
+        <div class="arrow arrow-left" id="leftArrow"></div>
+        <div class="arrow arrow-right" id="rightArrow"></div>
+      </div>
+    </div>
+  </div>
+    
+<!-- GSAP Core -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<!-- GSAP ScrollTrigger Plugin -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<!-- SwiperJS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Lenis (Smooth Scroll) -->
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.35/dist/lenis.min.js"></script>
+
+<!-- Your custom code (MUST be last) -->
+<script src="./main.js"></script>
+
+
+</body>
+</html>
