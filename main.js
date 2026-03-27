@@ -11,10 +11,13 @@
         });
 
 const canvas = document.querySelector("canvas");
-const ctx = canvas.getContext('2d');
+const ctx = canvas.getContext("2d");
+
+// Use devicePixelRatio for crisp rendering on all devices
+const dpr = window.devicePixelRatio || 1;
 
 let mouseMoved = false;
-let currentStrokeColor = "#000"; // default stroke color
+let currentStrokeColor = "#000";
 
 const pointer = {
   x: 0.5 * window.innerWidth,
@@ -36,15 +39,17 @@ const trail = new Array(params.pointsNumber).fill().map(() => ({
   dy: 0,
 }));
 
-window.addEventListener("mousemove", e => {
+window.addEventListener("mousemove", (e) => {
   mouseMoved = true;
   updateMousePosition(e.clientX, e.clientY);
   updateStrokeColor(e.clientX, e.clientY);
 });
-window.addEventListener("click", e => {
+
+window.addEventListener("click", (e) => {
   updateMousePosition(e.clientX, e.clientY);
 });
-window.addEventListener("touchmove", e => {
+
+window.addEventListener("touchmove", (e) => {
   mouseMoved = true;
   const touch = e.targetTouches[0];
   updateMousePosition(touch.clientX, touch.clientY);
@@ -59,9 +64,9 @@ function updateMousePosition(x, y) {
 function updateStrokeColor(x, y) {
   const elem = document.elementFromPoint(x, y);
   if (elem && elem.closest(".black-bg")) {
-    currentStrokeColor = "#fff"; // white stroke on dark bg
+    currentStrokeColor = "#fff";
   } else {
-    currentStrokeColor = "#000"; // black stroke elsewhere
+    currentStrokeColor = "#000";
   }
 }
 
@@ -71,8 +76,14 @@ window.addEventListener("resize", setupCanvas);
 
 function update(t) {
   if (!mouseMoved) {
-    pointer.x = (0.5 + 0.3 * Math.cos(0.002 * t) * Math.sin(0.005 * t)) * window.innerWidth;
-    pointer.y = (0.5 + 0.2 * Math.cos(0.005 * t) + 0.1 * Math.cos(0.01 * t)) * window.innerHeight;
+    pointer.x =
+      (0.5 + 0.3 * Math.cos(0.002 * t) * Math.sin(0.005 * t)) *
+      window.innerWidth;
+    pointer.y =
+      (0.5 +
+        0.2 * Math.cos(0.005 * t) +
+        0.1 * Math.cos(0.01 * t)) *
+      window.innerHeight;
   }
 
   ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -109,8 +120,18 @@ function update(t) {
 }
 
 function setupCanvas() {
-  canvas.width = window.innerWidth;
-  canvas.height = window.innerHeight;
+  // Adjust for devicePixelRatio for sharpness
+  const width = window.innerWidth;
+  const height = window.innerHeight;
+
+  canvas.style.width = width + "px";
+  canvas.style.height = height + "px";
+
+  canvas.width = width * dpr;
+  canvas.height = height * dpr;
+
+  ctx.setTransform(1, 0, 0, 1, 0, 0); // reset any existing transform
+  ctx.scale(dpr, dpr); // scale canvas drawing context
 }
 
 
@@ -338,9 +359,9 @@ document.addEventListener("DOMContentLoaded", () => {
   
 
   const container = document.querySelector(".trail-container");
-
+  const isMobile = window.innerWidth < 768;
   const config = {
-    imageCount: 35,
+    imageCount: isMobile ? 15 : 35,
     imageLifespan: 350,
     removalDelay: 50,
     mouseThreshold: 100,
@@ -351,6 +372,7 @@ document.addEventListener("DOMContentLoaded", () => {
     inEasing: "cubic-bezier(.07,.5,.5,1)",
     outEasing: "cubic-bezier(.87, 0, .13, 1)",
   };
+  
 
   const images = Array.from(
     { length: config.imageCount },
@@ -766,7 +788,7 @@ gsap.registerPlugin(ScrollTrigger);
 
     const artists = [
       {
-        name: "Daro N'Vell",
+        name: "Sagar Chaudhary",
         image: "./artist/artist-one.jpg",
         artworks: [
           "./artist/artist-one.jpg",
@@ -775,7 +797,7 @@ gsap.registerPlugin(ScrollTrigger);
         ]
       },
       {
-        name: "Kael Sorrin",
+        name: "Imran Bhagat",
         image: "./artist/artist-two.jpg",
         artworks: [
           "./artist/artist-two.jpg",
@@ -785,7 +807,7 @@ gsap.registerPlugin(ScrollTrigger);
         ]
       },
       {
-        name: "Tavion Rhyse",
+        name: "Chetan Chaudhary",
         image: "./artist/artist-three.jpg",
         artworks: [
           "./artist/artist-three.jpg",

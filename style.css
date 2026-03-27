@@ -499,7 +499,7 @@ font-size: 10em;
             background-image: url('/public/action/piercing.jpg');
         }
         .tatto-section .bg {
-            background-image: url('/public/tattoo.jpg');
+            background-image: url('/public/action/tattoo.jpg');
         }
         .content {
              display: flex
@@ -879,3 +879,130 @@ padding: 10px 0 20px;
         flex: 0 0 50%; /* Show 2 artists on smaller screens */
       }
     }
+
+@media (max-width: 767px) {
+  .hero-text h1 span {
+    font-size: 2.5em;
+    letter-spacing: -12px;
+}
+.hero-text p {
+    font-size: 2em;
+    color: #000;
+    mix-blend-mode: exclusion;
+    margin: 0;
+}
+.side-menu{
+  display: none;
+}
+.hero-section nav{
+  padding: 1.5em 1.5em 0;
+}
+.trail-container{
+  top: 95px;
+}
+.hero-text{
+      bottom: 20%;
+}
+.hero-section{
+      height: 80svh;
+}
+
+.team-box{
+      width: 100%;
+      margin-bottom: 100px;
+          margin-left: 0em;
+}
+.team-box img{
+  margin: 0 auto;
+    display: block;
+}
+.team-crendential {
+    position: absolute;
+    top: 69%;
+    left: 11%;
+    width: 77%;
+}
+.team-crendential h2 {
+    font-size: 2em;
+    margin: 0;
+    margin-bottom: 5px;
+}
+.team-crendential p {
+    margin: 0;
+    margin-bottom: 10px;
+}
+.about-us-section h1{
+  font-size: 7vw;
+    margin-bottom: 1em;
+}
+.tatto-section, .piercing-section{
+  flex-direction: column;
+}
+.bg{
+  top: -50px;
+}
+.section-content .content{
+  padding: 0em 2em;
+}
+    .content h1 {
+        font-size: 9.5vw;
+    margin: 0;
+}
+ .content p{
+      font-size: 3vw;
+    line-height: 4vw;
+ }
+ .tatto-section .section-bg .bg {
+        top: 46px;
+    }
+    .marquee-container{
+      padding: 2em 0;
+    }
+    .text-container{
+          font-size: 4rem;
+    }
+    .container-artist{
+          margin: 0 auto;
+    }
+    .dot-nav{
+          gap: 60px;
+          bottom: 41%;
+          z-index: 99999;
+    }
+    .dot-nav:after{
+          top: 37%;
+    }
+    .right-column{
+          background: transparent;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    justify-content: space-between;
+    }
+    .artist-name{
+          width: 100%;
+              font-size: 2rem;
+    }
+    .artist-slider{
+          margin-top: auto;
+    }
+    .arrow{
+      width: 40px;
+    }
+    .arrow-left{
+    position: absolute;
+    top: 72%;
+    left: 0;
+    }
+    .arrow-right{
+    position: absolute;
+    top: 72%;
+    right: 0;
+    }
+    .artist-slide img{
+          height: 200px;
+    }
+    .tatto-section .section-content{
+      order: 2;
+    }
+}
